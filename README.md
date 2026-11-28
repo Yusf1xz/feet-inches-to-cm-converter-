@@ -19,8 +19,8 @@ A simple console program that converts a height in **feet and inches** into **ce
 - Debugging a logic bug (I forgot to add the remaining inches at first! 🐛)
 
 ## 📸 Screenshots
-![Program Screenshot 1](screenshot1.png)
-![Program Screenshot 2](screenshot2.png)
+![Program Screenshot 1](Images/screenshot1.png)
+![Program Screenshot 2](Images/screenshot2.png)
 
 ## ▶️ How to Run
 ```bash
