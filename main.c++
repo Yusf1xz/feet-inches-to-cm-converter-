@@ -30,7 +30,7 @@ int main()
     cout << " 👣 Enter Feet : ";
     cin >> feet;
     cout << "\n";
-    while (feet < 0)
+    while (feet <= 0)
     {
         cout << " ❌ Feet can't be negative, try again : ";
         cin >> feet;
